@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
 
+> **Status: Archived / Superseded.** Superseded by [statcensus](https://github.com/h-a-forster/statcensus), which merges `certtables`, `strdcheck`, and `statdrift` into one living runner.
+
 How many digits does your data stack get right? strdcheck measures the numerical accuracy of
 numpy, pandas, polars, DuckDB, scipy, statsmodels and PyTorch on the NIST Statistical
 Reference Datasets (StRD), using the log relative error (LRE): the number of correct
